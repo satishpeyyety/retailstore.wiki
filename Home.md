@@ -11,12 +11,15 @@ Bill details the products, quantity, total cost,sales tax and the total value of
 # REST endpoints
 Client can add/update/modify products and orders using the REST endpoints.Below is overview of REST end points:
 
+## Products
 *  GET /products - fetches list of all product data
 *  GET /products/{id} - fetch a specific product
 *  POST /products - Creates a new product based on request JSON
 *  PUT /products/{id} - Updates product data based on request JSON
 *  DELETE /products/{id} - Delete an existing product
- 
+
+
+## Bills
 *  GET /bills - fetches all bill data
 *  GET /bills/{id} - fetches bill of a particular id
 *  POST /bills - creates a bill Id. Client has to use this bill Id while adding and removing products
