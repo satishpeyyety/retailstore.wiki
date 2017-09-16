@@ -32,13 +32,11 @@ Client can add/update/modify products and orders using the REST endpoints.Below 
 
 ## Pre-requisites:
  to run application are Java, Maven and Git. Application can be run locally in following ways:
-1) Download the jar from Git and run with below command:
-	java -jar RetaileStoreApplication-0.0.1-SNAPSHOT.jar
+1) Download the jar from Git and run with command:
+``````java -jar RetaileStoreApplication-0.0.1-SNAPSHOT.jar
 
 2) Build and run locally:
-````````1. Create a new directory called "retailstoreapp" ````````
-````````2. Clone repository using following command:````````
-````````git clone https://github.com/satishpeyyety/retailstore.git .````````
-````````3. Run the application through maven````````
-````````mvn spring-boot:run````````
-````````4. Access and invoke APIs using url : http://localhost:8080/swagger-ui.html````````
+* Create a new directory called "retailstoreapp" 
+* Clone repository using following command:git clone https://github.com/satishpeyyety/retailstore.git .
+* Run the application through maven: mvn spring-boot:run
+* Access and invoke APIs using url : http://localhost:8080/swagger-ui.html
